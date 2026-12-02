@@ -1,12 +1,12 @@
 {
-    "version": "1.22.1",
+    "version": "1.22.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.1/radar_v1.22.1_windows_amd64.zip",
+            "url": "https://github.com/skyhook-io/radar/releases/download/v1.22.2/radar_v1.22.2_windows_amd64.zip",
             "bin": [
                 "kubectl-radar.exe"
             ],
-            "hash": "35fd3d43874e83a74f1f49b75564177bda73a0079c3e9cbed54fe07c023ba543"
+            "hash": "1c61b204d0f7fbf3ade1cb4ccf556d5ed028bf6dbbc378bd09d0cc534c959b30"
         }
     },
     "homepage": "https://github.com/skyhook-io/radar",
