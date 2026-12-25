@@ -1,15 +1,15 @@
 {
-    "version": "1.24.1",
+    "version": "1.25.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/skyhook-io/radar/releases/download/v1.24.1/radar-desktop_v1.24.1_windows_amd64.zip",
+            "url": "https://github.com/skyhook-io/radar/releases/download/v1.25.0/radar-desktop_v1.25.0_windows_amd64.zip",
             "bin": [
                 "Radar.exe"
             ],
             "shortcuts": [
                 ["Radar.exe", "Radar"]
             ],
-            "hash": "76d847991594fd65a762ad9163cf317a5462f2811f422117db5557364aebb242"
+            "hash": "788410ee79d5b8fdd63f75ce80a094d1d89cfe5388bd0ebfd661ad02d1d15218"
         }
     },
     "homepage": "https://github.com/skyhook-io/radar",
